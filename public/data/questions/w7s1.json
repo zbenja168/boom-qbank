@@ -47,8 +47,7 @@
       ],
       "topicId": "chromosomes",
       "topicName": "Chromosomes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo40-002",
@@ -95,8 +94,7 @@
       ],
       "topicId": "chromosomes",
       "topicName": "Chromosomes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo40-003",
@@ -191,8 +189,7 @@
       ],
       "topicId": "chromosomes",
       "topicName": "Chromosomes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo40-005",
@@ -429,8 +426,7 @@
       ],
       "topicId": "chromosomes",
       "topicName": "Chromosomes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo40-010",
@@ -524,8 +520,7 @@
       ],
       "topicId": "chromosomes",
       "topicName": "Chromosomes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo40-012",
@@ -954,8 +949,7 @@
       ],
       "topicId": "variants-in-chromosome-number",
       "topicName": "Numerical & Structural Chromosomal Alterations (1/3) - Variants in Chromosome Number",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo41-008",
@@ -1002,8 +996,7 @@
       ],
       "topicId": "variants-in-chromosome-number",
       "topicName": "Numerical & Structural Chromosomal Alterations (1/3) - Variants in Chromosome Number",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo41-009",
@@ -1381,8 +1374,7 @@
       ],
       "topicId": "sex-chromosome-aneuploidy",
       "topicName": "Sex Chromosome Aneuploidy",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo42-004",
@@ -1429,8 +1421,7 @@
       ],
       "topicId": "sex-chromosome-aneuploidy",
       "topicName": "Sex Chromosome Aneuploidy",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo42-005",
@@ -1477,8 +1468,7 @@
       ],
       "topicId": "sex-chromosome-aneuploidy",
       "topicName": "Sex Chromosome Aneuploidy",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo42-006",
@@ -1525,8 +1515,7 @@
       ],
       "topicId": "sex-chromosome-aneuploidy",
       "topicName": "Sex Chromosome Aneuploidy",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo42-007",
@@ -2144,8 +2133,7 @@
       ],
       "topicId": "subchromosomal-deletion-syndromes",
       "topicName": "Numerical and Structural Chromosomal Alterations (2/3) - Subchromosomal Deletion Syndromes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo43-006",
@@ -2192,8 +2180,7 @@
       ],
       "topicId": "subchromosomal-deletion-syndromes",
       "topicName": "Numerical and Structural Chromosomal Alterations (2/3) - Subchromosomal Deletion Syndromes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo43-007",
@@ -2288,8 +2275,7 @@
       ],
       "topicId": "subchromosomal-deletion-syndromes",
       "topicName": "Numerical and Structural Chromosomal Alterations (2/3) - Subchromosomal Deletion Syndromes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo43-009",
@@ -2336,8 +2322,7 @@
       ],
       "topicId": "subchromosomal-deletion-syndromes",
       "topicName": "Numerical and Structural Chromosomal Alterations (2/3) - Subchromosomal Deletion Syndromes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo43-010",
@@ -2431,8 +2416,7 @@
       ],
       "topicId": "subchromosomal-deletion-syndromes",
       "topicName": "Numerical and Structural Chromosomal Alterations (2/3) - Subchromosomal Deletion Syndromes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo43-012",
@@ -2479,8 +2463,7 @@
       ],
       "topicId": "subchromosomal-deletion-syndromes",
       "topicName": "Numerical and Structural Chromosomal Alterations (2/3) - Subchromosomal Deletion Syndromes",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo44-001",
@@ -2526,8 +2509,7 @@
       ],
       "topicId": "mosaicism",
       "topicName": "Mosaicism",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo44-002",
@@ -2764,8 +2746,7 @@
       ],
       "topicId": "mosaicism",
       "topicName": "Mosaicism",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo44-007",
@@ -2811,8 +2792,7 @@
       ],
       "topicId": "mosaicism",
       "topicName": "Mosaicism",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo44-008",
@@ -2858,8 +2838,7 @@
       ],
       "topicId": "mosaicism",
       "topicName": "Mosaicism",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo44-009",
@@ -3045,8 +3024,7 @@
       ],
       "topicId": "mosaicism",
       "topicName": "Mosaicism",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo45-001",
@@ -3143,8 +3121,7 @@
       ],
       "topicId": "molecular-biology-techniques-cytogenetics",
       "topicName": "Molecular Biology Techniques (1 of 3) - Cytogenetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo45-003",
@@ -3336,8 +3313,7 @@
       ],
       "topicId": "molecular-biology-techniques-cytogenetics",
       "topicName": "Molecular Biology Techniques (1 of 3) - Cytogenetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo45-007",
@@ -3626,8 +3602,7 @@
       ],
       "topicId": "molecular-biology-techniques-cytogenetics",
       "topicName": "Molecular Biology Techniques (1 of 3) - Cytogenetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bopic-046",
@@ -4146,8 +4121,7 @@
       ],
       "topicId": "molecular-biology-techniques-cytogenetics-b54",
       "topicName": "Molecular Biology Techniques (1 of 3) - Cytogenetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo54-011",
@@ -4194,8 +4168,7 @@
       ],
       "topicId": "molecular-biology-techniques-cytogenetics-b54",
       "topicName": "Molecular Biology Techniques (1 of 3) - Cytogenetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo54-012",

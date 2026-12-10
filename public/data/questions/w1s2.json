@@ -189,8 +189,7 @@
       ],
       "topicId": "metabolic-overview-ii-oxphos",
       "topicName": "Metabolic Overview II: OXPHOS",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo03-005",
@@ -333,8 +332,7 @@
       ],
       "topicId": "metabolic-overview-ii-oxphos",
       "topicName": "Metabolic Overview II: OXPHOS",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo03-008",
@@ -381,8 +379,7 @@
       ],
       "topicId": "metabolic-overview-ii-oxphos",
       "topicName": "Metabolic Overview II: OXPHOS",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo03-009",
@@ -429,8 +426,7 @@
       ],
       "topicId": "metabolic-overview-ii-oxphos",
       "topicName": "Metabolic Overview II: OXPHOS",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo03-010",
@@ -765,8 +761,7 @@
       ],
       "topicId": "oxphos-uncouplers-and-inhibitors",
       "topicName": "Metabolic Overview II: OXPHOS Uncouplers and Inhibitors",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo04-005",
@@ -961,8 +956,7 @@
       ],
       "topicId": "oxphos-uncouplers-and-inhibitors",
       "topicName": "Metabolic Overview II: OXPHOS Uncouplers and Inhibitors",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo04-009",
@@ -1154,8 +1148,7 @@
       ],
       "topicId": "oxphos-uncouplers-and-inhibitors",
       "topicName": "Metabolic Overview II: OXPHOS Uncouplers and Inhibitors",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     }
   ]
 }

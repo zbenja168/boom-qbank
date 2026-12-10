@@ -95,8 +95,7 @@
       ],
       "topicId": "metabolic-overview-iii-o2-delivery-1-of-2",
       "topicName": "Metabolic Overview III: O2 Delivery (1 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo05-003",
@@ -237,8 +236,7 @@
       ],
       "topicId": "metabolic-overview-iii-o2-delivery-1-of-2",
       "topicName": "Metabolic Overview III: O2 Delivery (1 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo05-006",
@@ -477,8 +475,7 @@
       ],
       "topicId": "metabolic-overview-iii-o2-delivery-1-of-2",
       "topicName": "Metabolic Overview III: O2 Delivery (1 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo05-011",
@@ -573,8 +570,7 @@
       ],
       "topicId": "metabolic-overview-iii-o2-delivery-1-of-2",
       "topicName": "Metabolic Overview III: O2 Delivery (1 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo06-001",
@@ -621,8 +617,7 @@
       ],
       "topicId": "anemia-mcv-classification-b-vitamins",
       "topicName": "BOOM: Metabolic Overview III - O2 Delivery (2 of 2): Anemia, MCV Classification, and the B Vitamins",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo06-002",
@@ -766,8 +761,7 @@
       ],
       "topicId": "anemia-mcv-classification-b-vitamins",
       "topicName": "BOOM: Metabolic Overview III - O2 Delivery (2 of 2): Anemia, MCV Classification, and the B Vitamins",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo06-005",
@@ -863,8 +857,7 @@
       ],
       "topicId": "anemia-mcv-classification-b-vitamins",
       "topicName": "BOOM: Metabolic Overview III - O2 Delivery (2 of 2): Anemia, MCV Classification, and the B Vitamins",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo06-007",

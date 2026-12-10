@@ -95,8 +95,7 @@
       ],
       "topicId": "dyslipidemias-lipid-storage-disorders-and-defects-in-lipid-metabolism",
       "topicName": "Dyslipidemias, Lipid Storage Disorders, and other defects in Lipid Metabolism",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo38-003",
@@ -143,8 +142,7 @@
       ],
       "topicId": "dyslipidemias-lipid-storage-disorders-and-defects-in-lipid-metabolism",
       "topicName": "Dyslipidemias, Lipid Storage Disorders, and other defects in Lipid Metabolism",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo38-004",
@@ -287,8 +285,7 @@
       ],
       "topicId": "dyslipidemias-lipid-storage-disorders-and-defects-in-lipid-metabolism",
       "topicName": "Dyslipidemias, Lipid Storage Disorders, and other defects in Lipid Metabolism",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo38-007",
@@ -335,8 +332,7 @@
       ],
       "topicId": "dyslipidemias-lipid-storage-disorders-and-defects-in-lipid-metabolism",
       "topicName": "Dyslipidemias, Lipid Storage Disorders, and other defects in Lipid Metabolism",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo38-008",
@@ -572,8 +568,7 @@
       ],
       "topicId": "dyslipidemias-lipid-storage-disorders-and-defects-in-lipid-metabolism",
       "topicName": "Dyslipidemias, Lipid Storage Disorders, and other defects in Lipid Metabolism",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bopic-070",
@@ -1096,8 +1091,7 @@
       ],
       "topicId": "lysosomal-storage-and-peroxisomal-disorders",
       "topicName": "Dyslipidemias, Lipid Storage Disorders, and other defects in Lipid Metabolism (2 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo39-010",
@@ -1144,8 +1138,7 @@
       ],
       "topicId": "lysosomal-storage-and-peroxisomal-disorders",
       "topicName": "Dyslipidemias, Lipid Storage Disorders, and other defects in Lipid Metabolism (2 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo39-011",
@@ -1239,8 +1232,7 @@
       ],
       "topicId": "lysosomal-storage-and-peroxisomal-disorders",
       "topicName": "Dyslipidemias, Lipid Storage Disorders, and other defects in Lipid Metabolism (2 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     }
   ]
 }

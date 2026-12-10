@@ -11,8 +11,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 4,
+          "hyCoreCount": 3
         },
         {
           "id": "metabolic-overview-i-general-reactions-2-of-2",
@@ -21,8 +21,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 11
+          "hyCount": 7,
+          "hyCoreCount": 7
         }
       ],
       "week": 1,
@@ -40,8 +40,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 3,
+          "hyCoreCount": 3
         },
         {
           "id": "oxphos-uncouplers-and-inhibitors",
@@ -50,8 +50,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 5
         }
       ],
       "week": 1,
@@ -69,8 +69,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "anemia-mcv-classification-b-vitamins",
@@ -79,8 +79,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 6,
+          "hyCoreCount": 4
         }
       ],
       "week": 1,
@@ -98,8 +98,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "dna-damage-and-dna-repair-mechanism",
@@ -108,8 +108,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 2,
+          "hyCoreCount": 2
         },
         {
           "id": "dna-structure",
@@ -118,8 +118,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 2,
+          "hyCoreCount": 2
         },
         {
           "id": "dna-replication",
@@ -128,8 +128,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 10
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "the-central-dogma-dna-to-rna-to-proteins",
@@ -138,8 +138,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 4,
+          "hyCoreCount": 2
         },
         {
           "id": "dna-point-mutations",
@@ -148,8 +148,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 4,
+          "hyCoreCount": 4
         }
       ],
       "week": 2,
@@ -167,8 +167,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 2,
+          "hyCoreCount": 1
         },
         {
           "id": "proteins-enzymatic-machines-protein-based-disorders-i-2",
@@ -177,8 +177,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 12
+          "hyCount": 7,
+          "hyCoreCount": 7
         }
       ],
       "week": 2,
@@ -196,8 +196,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 7
+          "hyCount": 5,
+          "hyCoreCount": 3
         },
         {
           "id": "proteins-enzymatic-machines-protein-based-disorders-ii",
@@ -206,8 +206,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 12
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "biotechniques-protein-detection",
@@ -216,8 +216,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 8
+          "hyCount": 7,
+          "hyCoreCount": 6
         }
       ],
       "week": 2,
@@ -235,8 +235,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 5,
+          "hyCoreCount": 2
         },
         {
           "id": "glycogen-lactose-intolerance-galactosemia",
@@ -245,8 +245,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 5,
+          "hyCoreCount": 4
         }
       ],
       "week": 3,
@@ -264,8 +264,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 5,
+          "hyCoreCount": 4
         },
         {
           "id": "carbohydrate-metabolism-fructose-polyol-disorders",
@@ -274,8 +274,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 6,
+          "hyCoreCount": 4
         }
       ],
       "week": 3,
@@ -293,8 +293,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "cholesterol-synthesis-and-ketone-bodies",
@@ -303,8 +303,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 4
         },
         {
           "id": "boom-lipids-and-lipid-metabolism-introduction-3-of-3",
@@ -313,8 +313,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 6
+          "hyCount": 5,
+          "hyCoreCount": 4
         }
       ],
       "week": 3,
@@ -332,8 +332,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "overview-of-cell-signaling-2",
@@ -342,8 +342,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 10
+          "hyCount": 7,
+          "hyCoreCount": 7
         }
       ],
       "week": 4,
@@ -361,8 +361,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 5,
+          "hyCoreCount": 4
         },
         {
           "id": "cell-signaling-fed-and-fasting-metabolic-state-2",
@@ -371,8 +371,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 4,
@@ -390,8 +390,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 9
+          "hyCount": 7,
+          "hyCoreCount": 6
         },
         {
           "id": "fat-soluble-vitamins-a-d-e-k",
@@ -400,8 +400,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 10
+          "hyCount": 7,
+          "hyCoreCount": 6
         },
         {
           "id": "basic-nutritional-requirements-select-minerals",
@@ -410,8 +410,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 4,
+          "hyCoreCount": 4
         }
       ],
       "week": 5,
@@ -429,8 +429,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "nitrogen-balance-and-urea-cycle",
@@ -439,8 +439,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 8
+          "hyCount": 5,
+          "hyCoreCount": 4
         }
       ],
       "week": 5,
@@ -458,8 +458,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 10
+          "hyCount": 7,
+          "hyCoreCount": 6
         }
       ],
       "week": 5,
@@ -477,8 +477,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 13
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "porphyrins-and-iron-homeostasis-2",
@@ -487,8 +487,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 10
+          "hyCount": 7,
+          "hyCoreCount": 7
         }
       ],
       "week": 6,
@@ -506,8 +506,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 6,
@@ -525,8 +525,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 13,
-          "hyCoreCount": 11
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "lysosomal-storage-and-peroxisomal-disorders",
@@ -535,8 +535,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 11,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 6,
@@ -554,8 +554,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 9
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "variants-in-chromosome-number",
@@ -564,8 +564,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 9
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "sex-chromosome-aneuploidy",
@@ -574,8 +574,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 11
+          "hyCount": 8,
+          "hyCoreCount": 7
         },
         {
           "id": "subchromosomal-deletion-syndromes",
@@ -584,8 +584,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "mosaicism",
@@ -594,8 +594,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 11,
-          "hyCoreCount": 8
+          "hyCount": 3,
+          "hyCoreCount": 3
         },
         {
           "id": "molecular-biology-techniques-cytogenetics",
@@ -604,8 +604,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 10,
-          "hyCoreCount": 6
+          "hyCount": 5,
+          "hyCoreCount": 3
         },
         {
           "id": "molecular-biology-techniques-cytogenetics-b54",
@@ -614,8 +614,8 @@
           "coreCount": 12,
           "extraCount": 0,
           "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "hyCount": 2,
+          "hyCoreCount": 2
         }
       ],
       "week": 7,
@@ -633,8 +633,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 15,
-          "hyCoreCount": 11
+          "hyCount": 10,
+          "hyCoreCount": 8
         },
         {
           "id": "genotype-phenotype-correlation",
@@ -643,8 +643,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 5,
+          "hyCoreCount": 4
         },
         {
           "id": "molecular-biology-techniques-dna-analysis",
@@ -653,8 +653,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 6
+          "hyCount": 5,
+          "hyCoreCount": 3
         },
         {
           "id": "molecular-biology-techniques-dna-analysis-b55",
@@ -663,8 +663,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 6
+          "hyCount": 5,
+          "hyCoreCount": 3
         },
         {
           "id": "repeat-expansion-disorders",
@@ -673,8 +673,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "mitochondrial-diseases",
@@ -683,7 +683,7 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 11,
+          "hyCount": 7,
           "hyCoreCount": 7
         }
       ],
@@ -702,8 +702,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 3,
+          "hyCoreCount": 3
         },
         {
           "id": "multifactorial-disorders",
@@ -712,8 +712,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 3,
+          "hyCoreCount": 3
         },
         {
           "id": "multifactorial-disorders-b59",
@@ -722,8 +722,8 @@
           "coreCount": 12,
           "extraCount": 0,
           "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "hyCount": 2,
+          "hyCoreCount": 2
         },
         {
           "id": "population-genetics",
@@ -732,8 +732,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "population-genetics-b60",
@@ -742,8 +742,8 @@
           "coreCount": 12,
           "extraCount": 0,
           "questionCount": 12,
-          "hyCount": 4,
-          "hyCoreCount": 4
+          "hyCount": 2,
+          "hyCoreCount": 2
         }
       ],
       "week": 7,
@@ -761,8 +761,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 3,
+          "hyCoreCount": 3
         },
         {
           "id": "prenatal-genetic-testing-neonatal-screening",
@@ -771,8 +771,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 8,
@@ -790,8 +790,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 5,
+          "hyCoreCount": 4
         }
       ],
       "week": 8,
@@ -809,8 +809,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 8,

@@ -238,8 +238,7 @@
       ],
       "topicId": "molecular-biology-techniques-rna-analysis",
       "topicName": "Molecular Biology Techniques (3 of 3), RNA analysis",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo56-006",
@@ -380,8 +379,7 @@
       ],
       "topicId": "molecular-biology-techniques-rna-analysis",
       "topicName": "Molecular Biology Techniques (3 of 3), RNA analysis",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo56-009",
@@ -475,8 +473,7 @@
       ],
       "topicId": "molecular-biology-techniques-rna-analysis",
       "topicName": "Molecular Biology Techniques (3 of 3), RNA analysis",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo56-011",
@@ -523,8 +520,7 @@
       ],
       "topicId": "molecular-biology-techniques-rna-analysis",
       "topicName": "Molecular Biology Techniques (3 of 3), RNA analysis",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo56-012",
@@ -714,8 +710,7 @@
       ],
       "topicId": "prenatal-genetic-testing-neonatal-screening",
       "topicName": "Prenatal Genetic Testing & Neonatal Screening",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo57-004",
@@ -810,8 +805,7 @@
       ],
       "topicId": "prenatal-genetic-testing-neonatal-screening",
       "topicName": "Prenatal Genetic Testing & Neonatal Screening",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo57-006",
@@ -1047,8 +1041,7 @@
       ],
       "topicId": "prenatal-genetic-testing-neonatal-screening",
       "topicName": "Prenatal Genetic Testing & Neonatal Screening",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo57-011",
@@ -1143,8 +1136,7 @@
       ],
       "topicId": "prenatal-genetic-testing-neonatal-screening",
       "topicName": "Prenatal Genetic Testing & Neonatal Screening",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     }
   ]
 }

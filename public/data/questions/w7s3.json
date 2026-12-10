@@ -143,8 +143,7 @@
       ],
       "topicId": "genomic-imprinting-disorders",
       "topicName": "Genomic Imprinting Disorders",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo51-004",
@@ -192,8 +191,7 @@
       ],
       "topicId": "genomic-imprinting-disorders",
       "topicName": "Genomic Imprinting Disorders",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo51-005",
@@ -240,8 +238,7 @@
       ],
       "topicId": "genomic-imprinting-disorders",
       "topicName": "Genomic Imprinting Disorders",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo51-006",
@@ -382,8 +379,7 @@
       ],
       "topicId": "genomic-imprinting-disorders",
       "topicName": "Genomic Imprinting Disorders",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo51-009",
@@ -430,8 +426,7 @@
       ],
       "topicId": "genomic-imprinting-disorders",
       "topicName": "Genomic Imprinting Disorders",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo51-010",
@@ -669,8 +664,7 @@
       ],
       "topicId": "multifactorial-disorders",
       "topicName": "Multifactorial Disorders",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo52-003",
@@ -862,8 +856,7 @@
       ],
       "topicId": "multifactorial-disorders",
       "topicName": "Multifactorial Disorders",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo52-007",
@@ -910,8 +903,7 @@
       ],
       "topicId": "multifactorial-disorders",
       "topicName": "Multifactorial Disorders",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo52-008",
@@ -958,8 +950,7 @@
       ],
       "topicId": "multifactorial-disorders",
       "topicName": "Multifactorial Disorders",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo52-009",
@@ -1006,8 +997,7 @@
       ],
       "topicId": "multifactorial-disorders",
       "topicName": "Multifactorial Disorders",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo52-010",
@@ -1433,8 +1423,7 @@
       ],
       "topicId": "multifactorial-disorders-b59",
       "topicName": "Multifactorial Disorders",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo59-007",
@@ -1717,8 +1706,7 @@
       ],
       "topicId": "multifactorial-disorders-b59",
       "topicName": "Multifactorial Disorders",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo53-001",
@@ -1764,8 +1752,7 @@
       ],
       "topicId": "population-genetics",
       "topicName": "Population Genetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo53-002",
@@ -2094,8 +2081,7 @@
       ],
       "topicId": "population-genetics",
       "topicName": "Population Genetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo53-009",
@@ -2143,8 +2129,7 @@
       ],
       "topicId": "population-genetics",
       "topicName": "Population Genetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo53-010",
@@ -2236,8 +2221,7 @@
       ],
       "topicId": "population-genetics",
       "topicName": "Population Genetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo53-012",
@@ -2283,8 +2267,7 @@
       ],
       "topicId": "population-genetics",
       "topicName": "Population Genetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo60-001",
@@ -2474,8 +2457,7 @@
       ],
       "topicId": "population-genetics-b60",
       "topicName": "Population Genetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo60-005",
@@ -2711,8 +2693,7 @@
       ],
       "topicId": "population-genetics-b60",
       "topicName": "Population Genetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo60-010",

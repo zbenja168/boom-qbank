@@ -237,8 +237,7 @@
       ],
       "topicId": "fed-and-fasting-metabolic-state",
       "topicName": "Cell Signaling in Context: Fed and Fasting Metabolic State",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo27-006",
@@ -333,8 +332,7 @@
       ],
       "topicId": "fed-and-fasting-metabolic-state",
       "topicName": "Cell Signaling in Context: Fed and Fasting Metabolic State",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo27-008",
@@ -381,8 +379,7 @@
       ],
       "topicId": "fed-and-fasting-metabolic-state",
       "topicName": "Cell Signaling in Context: Fed and Fasting Metabolic State",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo27-009",
@@ -714,8 +711,7 @@
       ],
       "topicId": "cell-signaling-fed-and-fasting-metabolic-state-2",
       "topicName": "Cell Signaling in Context: Fed and Fasting Metabolic State (2 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo28-004",
@@ -810,8 +806,7 @@
       ],
       "topicId": "cell-signaling-fed-and-fasting-metabolic-state-2",
       "topicName": "Cell Signaling in Context: Fed and Fasting Metabolic State (2 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo28-006",
@@ -1047,8 +1042,7 @@
       ],
       "topicId": "cell-signaling-fed-and-fasting-metabolic-state-2",
       "topicName": "Cell Signaling in Context: Fed and Fasting Metabolic State (2 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "bo28-011",
@@ -1143,8 +1137,7 @@
       ],
       "topicId": "cell-signaling-fed-and-fasting-metabolic-state-2",
       "topicName": "Cell Signaling in Context: Fed and Fasting Metabolic State (2 of 2)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     }
   ]
 }
